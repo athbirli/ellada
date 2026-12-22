@@ -1,0 +1,108 @@
+<html>
+  <!-- ✏️ Αλλάζεις ό,τι θέλεις ανάμεσα στα tags. Τα χρώματα μπαίνουν με όνομα ή με # -->
+  <title>Η Ελλάδα</title>
+  <body style="font-family:sans-serif; background-color:#e8fcfc; color:black">
+
+    <!-- HEADER: λογότυπο και μενού -->
+    <header style="background-color:#008080; color:white; border:8px solid #008080; text-align:left; font-size:20px">
+      <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f9ed.svg" height="50px" id="start"/>
+      <b><font color="black">Η Ελλάδα</font></b> |
+      <a href="#staseis" style="color:white">Στάσεις</a> |
+      <a href="#valitsa" style="color:white">Βαλίτσα</a> |
+      <a href="#to-meros-mou" style="color:white">Το μέρος μου</a> |
+      <a href="#ki-alla" style="color:white">Κι άλλα</a>
+    </header>
+
+    <!-- MAIN: οι κύριες πληροφορίες -->
+    <main>
+      <h1 style="text-align:center; font-size:50px; background-color:#aedddd; color:black; border:20px solid #aedddd">Η Ελλάδα σε τρεις στάσεις<br/>
+        <!-- ✏️ Το τοπίο: εικόνες στη σειρά, κάθε μία με άλλο width -->
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3d4.svg" width="100px"/>
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f697.svg" width="130px"/>
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3db.svg" width="90px"/>
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f333.svg" width="190px"/>
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/26f5.svg" width="110px"/>
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3d6.svg" width="130px"/>
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f30a.svg" width="100px"/>
+      </h1>
+      <p style="text-align:center; font-size:20px"><i>Ένα βουνό, ένα νησί και ένας ναός.</i></p>
+      <p style="text-align:center"><a href="#staseis" style="background-color:#dc143c; color:white; border:12px solid #dc143c; font-size:20px">Πρώτη στάση</a></p>
+
+      <h2 id="staseis" style="font-size:40px; text-align:center; border:4px solid #008080">Οι στάσεις μας</h2>
+      <!-- Κάθε κελί έχει μια εικόνα, μια μικρή επικεφαλίδα και λίγα λόγια -->
+      <table style="font-size:20px; text-align:center">
+        <tr>
+          <td style="background-color:#f9fefe; color:black; border:15px solid #f9fefe">
+            <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3d4.svg" width="120px"/>
+            <h3>Όλυμπος</h3>
+            Το πιο ψηλό βουνό της Ελλάδας, σχεδόν 3.000 μέτρα. Εκεί έμεναν οι θεοί στους μύθους!
+          </td>
+          <td style="background-color:#bae3e3; color:black; border:15px solid #bae3e3">
+            <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3db.svg" width="120px"/>
+            <h3>Ακρόπολη</h3>
+            Ο Παρθενώνας είναι σχεδόν 2.500 χρονών.
+          </td>
+          <td style="background-color:#f9fefe; color:black; border:15px solid #f9fefe">
+            <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3d6.svg" width="120px"/>
+            <h3>Κρήτη</h3>
+            Το μεγαλύτερο νησί μας. Εκεί ζούσε ο Μινώταυρος στους μύθους.
+          </td>
+        </tr>
+      </table>
+
+      <h2 id="valitsa" style="font-size:40px; text-align:center; border:4px solid #008080">Τι βάζω στη βαλίτσα;</h2>
+      <!-- tr = γραμμή, td = κελί. colspan: φαρδύ κελί. rowspan: ψηλό κελί (όσες οι γραμμές από κάτω) -->
+      <table style="border-collapse:collapse; text-align:center; font-size:20px; background-color:#f9fefe; color:black">
+        <tr style="border:2px solid #008080">
+          <td colspan="3" style="font-size:40px; background-color:#008080; color:white">Λίστα για τη βαλίτσα</td>
+        </tr>
+        <tr style="border:2px solid #008080">
+          <td rowspan="4" style="border:2px solid #008080; background-color:#f9fefe"><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f392.svg" width="200px"/></td>
+          <td style="border:2px solid #008080; background-color:#bae3e3; color:black"><b>Πού πάω</b></td>
+          <td style="border:2px solid #008080"><b>Τι παίρνω</b></td>
+        </tr>
+        <tr style="border:2px solid #008080">
+          <td style="border:2px solid #008080; background-color:#bae3e3; color:black">Βουνό</td>
+          <td style="border:2px solid #008080">Μπουφάν και μπότες</td>
+        </tr>
+        <tr style="border:2px solid #008080">
+          <td style="border:2px solid #008080; background-color:#bae3e3; color:black">Θάλασσα</td>
+          <td style="border:2px solid #008080">Μαγιό και καπέλο</td>
+        </tr>
+        <tr style="border:2px solid #008080">
+          <td style="border:2px solid #008080; background-color:#bae3e3; color:black">Μουσείο</td>
+          <td style="border:2px solid #008080">Περιέργεια</td>
+        </tr>
+      </table>
+
+      <h2 id="to-meros-mou" style="font-size:40px; text-align:center; border:4px solid #008080">Το δικό μου μέρος</h2>
+      <p style="text-align:center; font-size:40px; background-color:#dc143c; color:white; border:25px solid #dc143c"><b><i>Γράψε εδώ το αγαπημένο σου μέρος!</i></b></p>
+
+      <h2 id="ki-alla" style="font-size:40px; text-align:center; border:4px solid #008080">Θέλεις κι άλλα;</h2>
+      <!-- Η εικόνα και τα λόγια είναι link σε άλλο site -->
+      <p style="text-align:center; font-size:20px">
+        <a href="https://el.wikipedia.org/wiki/Όλυμπος"><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f3d4.svg" width="120px"/></a><br/>
+        <a href="https://el.wikipedia.org/wiki/Όλυμπος" style="color:#dc143c">Ο Όλυμπος στη Βικιπαίδεια</a>
+      </p>
+    </main>
+
+    <!-- FOOTER: στοιχεία επικοινωνίας, όλα φανταστικά. Ποτέ δική σου διεύθυνση, τηλέφωνο, επώνυμο ή σχολείο -->
+    <footer style="background-color:#008080; color:white; text-align:center; border:8px solid #008080">
+      <h3>Επικοινωνία</h3>
+      <p style="font-size:20px">
+        Διεύθυνση: Πλανήτης Φαντασία 7<br/>
+        Τηλέφωνο: 000-1234
+      </p>
+      <p style="font-size:20px">Σημείο συνάντησης: ο χάρτης στον τοίχο.</p>
+      <p style="font-size:20px">
+        Τη σελίδα την έφτιαξε: DragonElsa<br/>
+        Εικόνες: Twemoji (CC BY 4.0)
+      </p>
+      <a href="#start" style="color:white; font-size:20px">
+        <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f9ed.svg" width="40px" style="opacity:0.5"/><br/>
+        Πήγαινε πάνω
+      </a>
+    </footer>
+
+  </body>
+</html>
